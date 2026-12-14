@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MeetUP</title>
+</head>
+<body>
+    <header>
+        <h1>
+            Web Development MeetUP
+        </h1>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#agenda">Agenda</a></li>
+            <li><a href="#register">Register</a></li>
+            <li><a href="#asked">Frequently Asked Questions</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+    <hr>
+    <main>
+
+
+        <!-- About Section -->
+        <section id="about">
+            <div >
+                <h2><ins>About The Event:</ins></h2>
+                <figure>
+                    <img src="assets/images/images.jpg"
+                        alt="Web development meetup"
+                        width="400">
+
+                    <figcaption>
+                         <mark>Students participating in a web development meetup.</mark>
+                    </figcaption>
+                </figure>
+                <p>
+                    This meetup is a great opportunity for students, beginners, and anyone interested in web development to come together, share knowledge, and explore the world of building websites. <br>
+                    Our goal is to help participants understand the fundamentals of web development, discover modern technologies, and gain practical knowledge through discussions and interactive sessions.
+                </p> 
+                <p>
+                    Our goal is to help participants understand web development fundamentals and gain practical knowledge.
+                </p>  
+                <h3>Who Can Attend:</h3>
+                
+                    <ul>
+                        <li>University Students</li>
+                        <li>Fresh Graduates</li>
+                        <li>Anyone with interest in web development</li>
+                    </ul>
+                
+                <p>
+                    Event Date Will BE:
+                    <time datetime="2026-12-30"><mark> 2026-12-30</mark></time>
+                </p>
+            </div>
+        </section>
+        <hr>
+
+
+        <!-- Agenda Section -->
+        <section id="agenda">
+            <h2><ins>Agenda:</ins>:</h2>
+            <h4><i><ins>Tutorial: </ins> </i></h4>
+            <video width="500" height="300" controls>
+            <source src="assets/videos/made-with-after-effects--figma---website-intro-animation.mp4"></video>
+            
+            <article>
+                <table border="1">
+                    <caption>Our Scheduale</caption>
+                    <thead>
+                        <tr>
+                            <th>Activity</th>
+                            <th>From</th>
+                            <th>TO</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Introduction</td>
+                            <td>10:00 AM</td>
+                            <td>11:00 AM</td>
+                        </tr>
+                        <tr>
+                            <td>Break</td>
+                            <td>11:00 AM</td>
+                            <td>11:30 AM</td>
+                        </tr>
+                        <tr>
+                            <td>WorkShop</td>
+                            <td>11:30 AM</td>
+                            <td>12:30 AM</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </article> 
+            <br>
+            <aside>
+                <span><mark>Registeration is Free</mark></span> <br>
+                <span><mark>Seets are Limited</mark></span> <br> <br>
+                <h4><i><ins>A Message from the Organizers: </ins> </i></h4>
+                <audio src="assets/audios/freesound_community-justicesociale-53156.mp3" controls></audio>
+            </aside>
+        </section>  
+        <hr>
+        <!-- Register form -->
+        <section id="register">
+            <h2><ins>Register Now:</ins></h2>
+            <form action="">
+                <!-- Personal Info Section -->
+                <fieldset>
+                    <legend>Personal Info</legend>
+                    <label for="fname">First Name:</label>
+                    <input type="text" name="fname" id="fname" placeholder="Enter Your First Name" > 
+                    
+                    <label for="lname">Last Name:</label>
+                    <input type="text" name="lname" id="lname" placeholder="Enter Your Last Name"><br> <br>
+
+                    <label for="address">Address:</label>
+                    <input type="text" name="address" id="address" placeholder="Enter Your Address">
+
+                    <label for="phone">Phone:</label>
+                    <input type="tel" name="phone" id="phone" placeholder="Enter Your Phone"> <br> <br>
+
+                    <label for="age">Age:</label>
+                    <input type="number" name="age" id="age" placeholder="Enter Your Age" min="19" max="30" >
+
+                    <label for="date">Date Of Birth</label>
+                    <input type="date" name="date" id="date"><br><br>
+
+                    <label for="mail">Email:</label>
+                    <input type="email" name="mail" id="mail" placeholder="Enter Your Email"> 
+
+                    <label for="password">Password*:</label>
+                    <input type="password" id="password" name="password" placeholder="***************" required>
+                    
+                    
+                </fieldset> <br> 
+                <!-- event info Section -->
+                <fieldset>
+                    
+                    <legend>Event Info:</legend>
+
+                    <label for="experience">Experience Level:</label>
+                    <select name="experience" id="experience">
+                    <option value="beginner">Beginner</option>
+                    <option value="intermediate" >Intermediate</option>
+                    <option value="advanced">Advanced</option>
+                    </select> <br> <br>
+
+                    <label for="">Attendence:</label> <br>
+                    <input type="radio" value="Onsite" name="attend" id="onsite">
+                    
+                    <label for="onsite">Onsite</label>
+                    <input type="radio" value="Online" name="attend" id="online">
+                    <label for="online">Online</label> <br> <br>
+
+                    <label for="file">Upload Your CV</label>
+                    <input type="file" name="file" id="file" accept=".pdf"> <br> <br>
+                    
+                    <label for="">Which Language You Prefere(Optional):</label> <br> <br>
+                    <label for="html" >HTML</label>
+                    <input type="checkbox" id="html" name="html" value="html" checked> <br>
+                    <label for="css">CSS</label>
+                    <input type="checkbox" id="css" name="css" value="css"> <br>
+                    <label for="js">Java Script</label>
+                    <input type="checkbox" id="js" name="js" value="js"> <br>
+                    <label for="bs">BootStrap</label>
+                    <input type="checkbox" id="bs" name="be" value="bs"><br> <br>
+
+                    <textarea name="qst" id="qst" placeholder="Any Question?" rows="10" cols="25" maxlength="50"></textarea> <br><br>
+
+                    <label for="interest">How Interest You are in the Web Development</label> 
+                    <input type="color" id="interest" name="interest"><br> <br>
+                    <label for="agree">Agree to Our Terms</label>
+                    <input type="checkbox" id="agree" name="agree" required> <br> <br>
+
+                    <input type="submit">
+                </fieldset>
+                <br> 
+                
+                
+
+            </form>
+        </section>
+        <hr>
+        <section id="asked">
+            <h2><ins>Frequently Asked Questions: </ins></h2>
+            <details>
+                <summary>Is The Event Free?</summary>
+                <p>Yes Completley</p>
+                
+                
+            </details>
+            
+            <details>
+                <summary>Do I Need Any Experience?</summary>
+                <p>No Beginners Are Welcomed</p>
+            </details>
+            <details>
+                <summary>Will I take Certficate?</summary>
+                <p>Yes All The Atendees Will Recive One</p>
+            </details>
+        </section>
+
+
+        <hr>
+
+        <!-- contact section --> 
+        <section id="contact"> 
+            <h2><ins>Additional and Contact Information:</ins></h2>
+            <h4>Useful Information:</h4>
+            <iframe width="250" height="250" src="https://www.youtube.com/embed/cnen7CpUCr4" 
+            title="Chapter 7 - Mapping ER Model To Relational Model - Full Lecture" frameborder="0" allow="accelerometer;
+            clipboard-write; encrypted-media; gyroscope; picture-in-picture;
+            web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe> <br>
+            <span><a href="https://www.w3schools.com/html/" target="_blank">W3Schools</a></span>    <br>
+            <span><a href="https://stackoverflow.com/questions" target="_blank">Stack Overflow</a></span>
+            <h4>Contact US</h4>
+            <span><a href="mailto:event@mail.com">Send Email</a></span>
+            <span><a href="tel:+025454656">Call Us</a></span>
+            <span><a href="assets/documents/Agenda.pdf" download>Download Event Agenda</a></span>
+        </section>
+
+        
+    </main>
+    <hr>
+    <footer>
+        <p>All Rights Reserved </p>
+        <span><a href="mailto:event@mail.com">Send Email</a></span>
+        <span><a href="tel:+025454656">Call Us</a></span>
+    </footer>
+    <hr>
+
+
+
+</body>
+</html>
