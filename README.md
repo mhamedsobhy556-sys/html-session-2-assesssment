@@ -22,9 +22,6 @@ The page provides information about the event, its agenda, useful learning resou
 - FAQ section using details and summary
 - Contact information and useful external links
 
-## Form Security Awareness
-User input must always be validated and sanitized before being processed by a server. Validation ensures that users enter data in the expected format, while sanitization helps remove potentially harmful content. Without proper handling, attackers may use SQL Injection to access or manipulate database information, or Cross-Site Scripting (XSS) to inject malicious scripts into a webpage. Therefore, secure input handling is essential for protecting websites and user data.
-
 ## How to Run
 1. Download or clone this repository.
 2. Open the project folder.
