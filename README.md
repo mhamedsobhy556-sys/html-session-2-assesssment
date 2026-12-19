@@ -10,8 +10,12 @@ This project is a Web Development Meetup page created using HTML5 only.
 
 The page provides information about the event, its agenda, useful learning resources, multimedia content, and a registration form.
 
-## Technologies Used
-- HTML5
+## Technologies & Tools
+
+<p align="left">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
+</p>
+
 
 ## Features
 - Semantic HTML structure
